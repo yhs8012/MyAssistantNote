@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDevelopmentRegion</key>
+	<string>ko</string>
+	<key>CFBundleExecutable</key>
+	<string>MyAssistantNote</string>
+	<key>CFBundleIdentifier</key>
+	<string>com.hslee.MyAssistantNote</string>
+	<key>CFBundleInfoDictionaryVersion</key>
+	<string>6.0</string>
+	<key>CFBundleName</key>
+	<string>MyAssistantNote</string>
+	<key>CFBundleDisplayName</key>
+	<string>나만의 비서노트</string>
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+	<key>CFBundleShortVersionString</key>
+	<string>1.0</string>
+	<key>CFBundleVersion</key>
+	<string>1</string>
+	<key>CFBundleIconFile</key>
+	<string>AppIcon</string>
+	<key>LSMinimumSystemVersion</key>
+	<string>14.0</string>
+	<key>LSApplicationCategoryType</key>
+	<string>public.app-category.productivity</string>
+	<key>NSPrincipalClass</key>
+	<string>NSApplication</string>
+	<key>NSHighResolutionCapable</key>
+	<true/>
+	<key>ATSApplicationFontsPath</key>
+	<string>Fonts</string>
+	<key>NSCalendarsFullAccessUsageDescription</key>
+	<string>나만의 비서노트가 캘린더 일정을 메모로 보여주고, 메모의 일정을 캘린더에 등록하기 위해 접근합니다.</string>
+	<key>NSHumanReadableCopyright</key>
+	<string>손글씨 글꼴: 나눔손글씨 펜 (SIL Open Font License 1.1)</string>
+</dict>
+</plist>

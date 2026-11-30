@@ -1,0 +1,29 @@
+# (선택) Xcode로 열고 싶을 때: brew install xcodegen && xcodegen generate
+# → MyAssistantNote.xcodeproj 가 만들어진다. 평소에는 ./build.sh 만으로 충분.
+name: MyAssistantNote
+options:
+  bundleIdPrefix: com.hslee
+  deploymentTarget:
+    macOS: "14.0"
+targets:
+  MyAssistantNote:
+    type: application
+    platform: macOS
+    sources:
+      - path: MyAssistantNote
+        excludes:
+          - "Resources/Fonts/**"
+          - "Info.plist"
+      - path: MyAssistantNote/Resources/Fonts
+        type: folder
+        buildPhase: resources
+    info:
+      path: MyAssistantNote/Info.plist
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.hslee.MyAssistantNote
+        PRODUCT_NAME: MyAssistantNote
+        SWIFT_VERSION: "5.9"
+        CODE_SIGN_IDENTITY: "-"
+        ENABLE_HARDENED_RUNTIME: NO
+        GENERATE_INFOPLIST_FILE: NO
